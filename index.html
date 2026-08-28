@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team MathruBhoomi | Classical Tamil App Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #FAF4ED;
+            --card-bg: #FFFFFF;
+            --primary-maroon: #7A1C1C;
+            --gold-accent: #C59B27;
+            --text-dark: #332219;
+            --text-muted: #665248;
+            --border-color: #E8D8C8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+            line-height: 1.6;
+            padding-bottom: 3rem;
+        }
+
+        /* Header Section */
+        header {
+            background: linear-gradient(135deg, #5A1212 0%, #7A1C1C 100%);
+            color: #FFFFFF;
+            text-align: center;
+            padding: 3rem 1.5rem;
+            border-bottom: 5px solid var(--gold-accent);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        .logo-container {
+            margin-bottom: 1.5rem;
+        }
+
+        .logo-container img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 4px solid var(--gold-accent);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            object-fit: cover;
+            background-color: #FFF;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            letter-spacing: 1px;
+            margin-bottom: 0.5rem;
+            color: #FFF8E7;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #E6C594;
+            font-weight: 500;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 2.5rem auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Grid Layout */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        /* Cards */
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: 0 4px 12px rgba(122, 28, 28, 0.05);
+        }
+
+        .card-title {
+            font-size: 1.3rem;
+            color: var(--primary-maroon);
+            border-bottom: 2px solid var(--gold-accent);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        /* Team Member List */
+        .member-list {
+            list-style: none;
+        }
+
+        .member-item {
+            padding: 0.8rem 0;
+            border-bottom: 1px dashed var(--border-color);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .member-item:last-child {
+            border-bottom: none;
+        }
+
+        .member-name {
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
+        .member-role {
+            font-size: 0.85rem;
+            background: #F3E8DC;
+            color: var(--primary-maroon);
+            padding: 0.2rem 0.6rem;
+            border-radius: 20px;
+            font-weight: 600;
+        }
+
+        /* Buttons & Links */
+        .btn-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .btn {
+            display: inline-block;
+            text-decoration: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-maroon);
+            color: #FFFFFF;
+            border: 1px solid var(--primary-maroon);
+        }
+
+        .btn-primary:hover {
+            background-color: #5A1212;
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--primary-maroon);
+            border: 2px solid var(--primary-maroon);
+        }
+
+        .btn-secondary:hover {
+            background-color: #F3E8DC;
+        }
+
+        /* Workflow Steps */
+        .pipeline-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .step-box {
+            background: #FAF4ED;
+            border: 1px solid var(--border-color);
+            padding: 1rem;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .step-num {
+            color: var(--gold-accent);
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            border-top: 1px solid var(--border-color);
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Logo -->
+    <header>
+        <div class="logo-container">
+            <!-- Replace image path if hosting locally -->
+            <img src="logo.jpg" alt="Classical Tamil Heritage Seal">
+        </div>
+        <h1>Team MathruBhoomi</h1>
+        <p>Aurex’26 Classical Tamil Lingual-Based Tech Hackathon</p>
+    </header>
+
+    <div class="container">
+        <div class="grid-2">
+            <!-- Team Structure -->
+            <div class="card">
+                <h2 class="card-title">👥 Team Structure</h2>
+                <ul class="member-list">
+                    <li class="member-item">
+                        <span class="member-name">VEDANTH ST</span>
+                        <span class="member-role">Team Leader</span>
+                    </li>
+                    <li class="member-item">
+                        <span class="member-name">HAKASH S</span>
+                        <span class="member-role">Coordinator</span>
+                    </li>
+                    <li class="member-item">
+                        <span class="member-name">SRI VATHSAN R</span>
+                        <span class="member-role">Tech Assist</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Project Links -->
+            <div class="card">
+                <h2 class="card-title">🔗 Project Repositories</h2>
+                <p style="margin-bottom: 1rem; color: var(--text-muted);">Access our live application portfolio, prototype, and open-source GitHub repository.</p>
+                <div class="btn-group">
+                    <a href="https://vedanth-123.github.io/Github-portfolio/" target="_blank" class="btn btn-primary">Live Portfolio</a>
+                    <a href="https://vedanth-123.github.io/Classical_Tamil_app/" target="_blank" class="btn btn-primary">App Prototype</a>
+                    <a href="https://github.com/Vedanth-123/Tamil-app-portfolio" target="_blank" class="btn btn-secondary">GitHub Repository</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project Overview -->
+        <div class="card">
+            <h2 class="card-title">📜 App Architecture & Pipeline</h2>
+            <p style="color: var(--text-muted); margin-bottom: 1.5rem;">
+                An end-to-end epigraphical dynamic recognition system designed to process classical Tamil scripts, inscriptions, and manuscripts into readable modern prose and English contexts.
+            </p>
+            <div class="pipeline-steps">
+                <div class="step-box">
+                    <div class="step-num">01</div>
+                    <strong>Capture</strong>
+                    <p style="font-size: 0.85rem; color: var(--text-muted);">Image & Manuscript Stream</p>
+                </div>
+                <div class="step-box">
+                    <div class="step-num">02</div>
+                    <strong>Preprocess</strong>
+                    <p style="font-size: 0.85rem; color: var(--text-muted);">Denoising & Binarization</p>
+                </div>
+                <div class="step-box">
+                    <div class="step-num">03</div>
+                    <strong>Recognise</strong>
+                    <p style="font-size: 0.85rem; color: var(--text-muted);">Vision Transformer OCR</p>
+                </div>
+                <div class="step-box">
+                    <div class="step-num">04</div>
+                    <strong>Output</strong>
+                    <p style="font-size: 0.85rem; color: var(--text-muted);">Modern Tamil & English</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Team MathruBhoomi | Tamil Heritage Trust Tech Initiative</p>
+    </footer>
+
+</body>
+</html>
